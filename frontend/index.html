@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Canastería Gourmet - Inicio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🍇</span>
+                La Canastería Gourmet
+            </a>
+            <div class="nav-left">
+                <div class="search-bar">
+                    <input type="search" placeholder="Buscar canastas gourmet, vinos o snacks..."
+                        aria-label="Buscar productos">
+                    <button class="btn btn-primary">Buscar</button>
+                </div>
+            </div>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Catálogo</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#contacto">Contacto</a>
+                <a href="login.html" id="nav-login">Iniciar Sesión</a>
+                <button class="btn btn-primary btn-cart" id="cart-toggle">
+                    <span class="cart-icon">🛒</span>
+                    <span id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero container">
+            <div class="hero-grid">
+                <div class="hero-copy">
+                    <span class="eyebrow">Selección gourmet</span>
+                    <h1>Canastas gourmet artesanales para regalar con estilo.</h1>
+                    <p>Explora nuestras canastas curadas con productos premium, aromas selectos y envases elegantes para
+                        cada momento significativo.</p>
+                    <div class="hero-actions">
+                        <a href="#catalogo" class="btn btn-primary">Ver catálogo</a>
+                        <a href="login.html" class="btn btn-outline">Mi cuenta</a>
+                    </div>
+                    <div class="hero-features">
+                        <div>
+                            <strong>+250</strong>
+                            <span>Productos gourmet</span>
+                        </div>
+                        <div>
+                            <strong>Artesanal</strong>
+                            <span>Curado con mimo</span>
+                        </div>
+                        <div>
+                            <strong>Envío premium</strong>
+                            <span>Embalaje seguro</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-card">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80"
+                            alt="Canasta gourmet con vino y quesos">
+                        <div class="hero-card-info">
+                            <span class="hero-card-badge">Edición limitada</span>
+                            <h2>Canasta de boda</h2>
+                            <p>Selección premium con quesos, vinos y dulces para una ocasión única.</p>
+                            <div class="hero-card-price">Desde <strong>S/ 349.90</strong></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="catalog container" id="catalogo">
+            <div class="catalog-header">
+                <div>
+                    <h2>Catálogo gourmet</h2>
+                    <p>Selecciona por categoría y descubre canastas perfectas para regalos empresariales, celebraciones
+                        y momentos especiales.</p>
+                </div>
+                <div class="filter-actions">
+                    <select class="form-control select-filter" id="category-filter">
+                        <option value="all">Todas las categorías</option>
+                        <option value="hogar">Hogar</option>
+                        <option value="regalos">Regalos</option>
+                        <option value="corporativo">Corporativo</option>
+                        <option value="ofertas">Ofertas</option>
+                    </select>
+                </div>
+            </div>
+            <div class="grid" id="productos-grid">
+                <!-- Productos inyectados por JS -->
+                <p>Cargando productos...</p>
+            </div>
+        </section>
+
+        <section class="info-section container" id="nosotros">
+            <div class="section-header">
+                <h2>Nosotros</h2>
+                <p>En La Canastería Gourmet creamos canastas con ingredientes seleccionados, presentaciones elegantes y
+                    envíos cuidadosos para regalos con alma.</p>
+            </div>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>Curaduría premium</h3>
+                    <p>Trabajamos con productores locales y marcas gourmet para garantizar calidad, frescura y sabor en
+                        cada canasta.</p>
+                </div>
+                <div class="info-card">
+                    <h3>Embalaje distintivo</h3>
+                    <p>Cada canasta llega con un packaging refinado y listo para regalar, ideal para eventos
+                        corporativos y ocasiones especiales.</p>
+                </div>
+                <div class="info-card">
+                    <h3>Atención personalizada</h3>
+                    <p>Te apoyamos en la selección según presupuesto, gusto y tipo de evento, con recomendaciones de
+                        canastas únicas.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section container" id="contacto">
+            <div class="section-header">
+                <h2>Contacto</h2>
+                <p>¿Tienes una consulta, pedido especial o quieres una cotización empresarial? Escríbenos y te
+                    responderemos enseguida.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <h3>Escríbenos</h3>
+                    <p>hola@lacanasteriagourmet.com</p>
+                    <p>Tel: +51 987 654 321</p>
+                </div>
+                <div class="contact-card">
+                    <h3>Visítanos</h3>
+                    <p>Av. Gourmet 123, Miraflores</p>
+                    <p>Lima, Perú</p>
+                </div>
+                <div class="contact-card contact-form-card">
+                    <h3>Déjanos un mensaje</h3>
+                    <form id="contact-form">
+                        <label class="form-label" for="contact-name">Nombre</label>
+                        <input class="form-control" type="text" id="contact-name" placeholder="Tu nombre" />
+                        <label class="form-label" for="contact-email">Correo</label>
+                        <input class="form-control" type="email" id="contact-email" placeholder="Tu correo" />
+                        <label class="form-label" for="contact-message">Mensaje</label>
+                        <textarea class="form-control" id="contact-message" rows="4"
+                            placeholder="¿En qué te podemos ayudar?"></textarea>
+                        <button type="button" class="btn btn-primary" id="contact-send">Enviar mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Carrito Sidebar -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Tu Carrito</h3>
+            <button id="cart-close" style="font-size: 1.5rem; color: var(--text-muted);">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Items inyectados por JS -->
+            <p>El carrito está vacío.</p>
+        </div>
+        <div class="cart-footer">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 1rem; font-weight: 700;">
+                <span>Total:</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            <button class="btn btn-primary" style="width: 100%;" id="btn-checkout">Ir al Checkout</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/carrito.js"></script>
+    <script src="js/productos.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
